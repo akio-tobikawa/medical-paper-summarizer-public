@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41850617": {
-      "title": "Monotherapy vs. combination therapy for Enterococcus faecalis bacteraemia: a target trial emulation.",
-      "reported_at": "2026-06-01T23:23:42.628463"
-    },
-    "41391714": {
-      "title": "Fostering an interdisciplinary culture of collaborative discussion to prevent central line-associated bloodstream infections.",
-      "reported_at": "2026-06-01T23:23:42.628463"
-    },
-    "41865905": {
-      "title": "ESBL-producing Escherichia coli bacteraemic urinary tract infections: Clinical and economic burden and antimicrobial stewardship opportunities in a retrospective cohort study.",
-      "reported_at": "2026-06-01T23:23:42.628463"
-    },
-    "42206916": {
-      "title": "Evaluation of combination therapy duration for endocarditis secondary to Enterobacterales.",
-      "reported_at": "2026-06-01T23:23:42.628463"
-    },
-    "42213330": {
-      "title": "Site-specific and time-varying Acinetobacter colonization and risk of invasive infection in critically ill patients.",
-      "reported_at": "2026-06-01T23:23:42.628463"
-    },
     "42008253": {
       "title": "Fecal Microbiota Transplant and Multidrug-Resistant Organism Decolonization in Gastrointestinal Disease: A Randomized Clinical Trial.",
       "reported_at": "2026-06-02T23:29:55.251441"
@@ -3079,6 +3059,26 @@
     "43082135": {
       "title": "Predicting early bactericidal activity of tuberculosis drug combinations using a translational pharmacokinetic-pharmacodynamic modeling approach.",
       "reported_at": "2026-11-28T03:43:53.652348"
+    },
+    "43097264": {
+      "title": "'Tis the season: how three common respiratory viral infections affect cardiac biomarkers and clinical outcomes.",
+      "reported_at": "2026-11-29T02:49:35.895320"
+    },
+    "43096800": {
+      "title": "Influenza-specific Plasmablast Responses Elicited by Vaccination of Infants and Toddlers.",
+      "reported_at": "2026-11-29T02:49:35.895320"
+    },
+    "43078111": {
+      "title": "Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+      "reported_at": "2026-11-29T02:49:35.895320"
+    },
+    "43076103": {
+      "title": "cp BVDV NADL infection remodels MAMs and alters IP3R associated ER-mitochondrial signaling.",
+      "reported_at": "2026-11-29T02:49:35.895320"
+    },
+    "43100143": {
+      "title": "<i>Candidozyma (Candida) auris</i> identification in neonatal and pediatric admissions at United States hospitals, 2009-2024.",
+      "reported_at": "2026-11-29T02:49:35.895320"
     }
   }
 }
