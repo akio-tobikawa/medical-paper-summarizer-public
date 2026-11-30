@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42008253": {
-      "title": "Fecal Microbiota Transplant and Multidrug-Resistant Organism Decolonization in Gastrointestinal Disease: A Randomized Clinical Trial.",
-      "reported_at": "2026-06-02T23:29:55.251441"
-    },
-    "42227056": {
-      "title": "Efficacy and Safety of Newer Antibiotics Versus Generic Antibiotics for Hospital-Acquired and Ventilator-Associated Bacterial Pneumonia: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
-      "reported_at": "2026-06-02T23:29:55.251441"
-    },
-    "42227019": {
-      "title": "Swab Testing to Optimize Pneumonia Treatment With Empiric Vancomycin: A Randomized Controlled Trial.",
-      "reported_at": "2026-06-02T23:29:55.251441"
-    },
-    "42227053": {
-      "title": "Antibiotic Clinical Trials: A Review of the Past, Present Challenges, and Potential Solutions.",
-      "reported_at": "2026-06-02T23:29:55.251441"
-    },
-    "41850501": {
-      "title": "Ceftazidime/avibactam-resistant carbapenem-resistant Klebsiella pneumoniae in China: A nationwide multicenter study.",
-      "reported_at": "2026-06-02T23:29:55.251441"
-    },
     "41314221": {
       "title": "Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia.",
       "reported_at": "2026-06-03T23:28:50.862766"
@@ -3079,6 +3059,14 @@
     "43100143": {
       "title": "<i>Candidozyma (Candida) auris</i> identification in neonatal and pediatric admissions at United States hospitals, 2009-2024.",
       "reported_at": "2026-11-29T02:49:35.895320"
+    },
+    "43104207": {
+      "title": "Fatal Mycobacterium abscessus infective endocarditis following atrial septal defect occluder implantation in a young immunocompetent patient: A case report and literature review.",
+      "reported_at": "2026-11-30T03:05:17.015295"
+    },
+    "43076171": {
+      "title": "Genomic analysis of <i>Klebsiella pneumoniae</i> bloodstream isolates reveals rare hypervirulence, no convergence with antimicrobial resistance, and a <i>bla</i><sub>SHV</sub> promoter variant associated with elevated cefiderocol MICs at a German university hospital.",
+      "reported_at": "2026-11-30T03:05:17.015295"
     }
   }
 }
