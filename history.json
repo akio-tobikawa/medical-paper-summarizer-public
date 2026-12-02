@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42231367": {
-      "title": "Plasma antioxidant capacity as a predictor of mortality in critically ill patients.",
-      "reported_at": "2026-06-04T23:04:50.964574"
-    },
-    "41619753": {
-      "title": "Immediate or high-dose antituberculosis therapy for HIV-related sepsis in Tanzania and Uganda (ATLAS): a phase 3, open-label, randomised, controlled, 2 × 2 factorial, superiority trial.",
-      "reported_at": "2026-06-04T23:04:50.964574"
-    },
-    "41837717": {
-      "title": "Inhaled Antibiotics to Treat Ventilator-Associated Pneumonia: A Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-04T23:04:50.964574"
-    },
-    "42226253": {
-      "title": "Predictive validity of daily sequential organ failure assessment (SOFA)-2 score for 30-day mortality.",
-      "reported_at": "2026-06-04T23:04:50.964574"
-    },
-    "42223838": {
-      "title": "The evolution of sepsis care: from protocol-driven management to personalized intensive care.",
-      "reported_at": "2026-06-04T23:04:50.964574"
-    },
     "41371302": {
       "title": "Automated surveillance system for surgical site infection in coronary artery bypass graft surgery in tertiary care hospitals.",
       "reported_at": "2026-06-05T23:02:01.661335"
@@ -3067,6 +3047,26 @@
     "43109625": {
       "title": "Guidance Without Clinical Evidence: Beware the Trojan Horse for Stenotrophomonas maltophilia Infections.",
       "reported_at": "2026-12-01T10:23:44.331152"
+    },
+    "43103487": {
+      "title": "Association between facility-level antibiotic use and antimicrobial resistance among unexposed residents in long-term care: a population-based study.",
+      "reported_at": "2026-12-02T17:15:09.157937"
+    },
+    "42570725": {
+      "title": "Impact of electronic stewardship interventions on antibiotic prescribing for asymptomatic bacteriuria: A multicenter observational study.",
+      "reported_at": "2026-12-02T17:15:09.157937"
+    },
+    "43119110": {
+      "title": "Antifungal stewardship: current landscape, emerging challenges and future directions - a narrative review and proposed metrics framework.",
+      "reported_at": "2026-12-02T17:15:09.157937"
+    },
+    "42217674": {
+      "title": "Impact of repeated auditing in antimicrobial stewardship programs on prescribing appropriateness: a ten-year observational cohort study of a national surveillance program.",
+      "reported_at": "2026-12-02T17:15:09.157937"
+    },
+    "42537721": {
+      "title": "Antibiotic overuse for never-appropriate acute respiratory tract infections among older adults presenting to United States emergency departments, 2013-2025: Interrupted time series analysis across national stewardship milestones.",
+      "reported_at": "2026-12-02T17:15:09.157937"
     }
   }
 }
