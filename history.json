@@ -1,45 +1,5 @@
 {
   "reported_pmids": {
-    "42234486": {
-      "title": "Likelihood of aggressive PK/PD target attainment of continuous-infusion beta-lactams during the first week of treatment of febrile neutropenia: findings from a 1-year prospective, monocentric study in onco-haematological patients.",
-      "reported_at": "2026-06-06T22:58:30.512241"
-    },
-    "41864361": {
-      "title": "Population pharmacokinetics and dosing regimen optimization of ceftazidime in plasma and cerebrospinal fluid of neonatal sepsis patients.",
-      "reported_at": "2026-06-06T22:58:30.512241"
-    },
-    "42225988": {
-      "title": "SEZ6-targeting antibody-drug conjugate ABBV-706 in advanced small cell lung cancer and solid tumors: a phase 1 trial.",
-      "reported_at": "2026-06-06T22:58:30.512241"
-    },
-    "42234077": {
-      "title": "Collecting Metabolite Pharmacokinetics in Drug-Drug Interaction Studies: A Review of Industry Practices and Data Utilization.",
-      "reported_at": "2026-06-06T22:58:30.512241"
-    },
-    "42059809": {
-      "title": "Time-varying voriconazole clearance during extracorporeal membrane oxygenation.",
-      "reported_at": "2026-06-06T22:58:30.512241"
-    },
-    "42240386": {
-      "title": "New Perspectives on Antimicrobial Agents: Fosmanogepix.",
-      "reported_at": "2026-06-07T22:59:14.476683"
-    },
-    "41232547": {
-      "title": "British Society for Medical Mycology best practice recommendations for the diagnosis of serious fungal diseases: 2025 update.",
-      "reported_at": "2026-06-07T22:59:14.476683"
-    },
-    "41864359": {
-      "title": "Prophylactic and therapeutic efficacy of monoclonal antibodies against avian influenza H5N1 virus.",
-      "reported_at": "2026-06-07T22:59:14.476683"
-    },
-    "42037397": {
-      "title": "Surveillance for invasive candidiasis in China (CHIF-NET 2018-2021): rising antifungal resistance observed in a nationwide longitudinal study.",
-      "reported_at": "2026-06-07T22:59:14.476683"
-    },
-    "41910957": {
-      "title": "Prompt and Intensive Antiviral Chemoprophylaxis in Nursing Home Influenza Outbreaks.",
-      "reported_at": "2026-06-07T22:59:14.476683"
-    },
     "41825533": {
       "title": "Clinical factors associated with central line-associated bloodstream infections in hospitalized dialysis patients.",
       "reported_at": "2026-06-08T23:09:35.180317"
@@ -3079,6 +3039,26 @@
     "43109597": {
       "title": "Increased incidence of invasive <i>Streptococcus agalactiae</i> diseases attributable to serotype IV in neonates and infants, Japan, 2023-2024.",
       "reported_at": "2026-12-03T21:20:59.284053"
+    },
+    "43120126": {
+      "title": "Intermittent versus continuous infusion: the role of infusion rate of beta-lactam antibiotics in sepsis and septic shock - a narrative review with GRADE-informed appraisal.",
+      "reported_at": "2026-12-05T03:19:48.521759"
+    },
+    "43117545": {
+      "title": "Population pharmacokinetic analyses of valproic acid in pediatric patients: a systematic review.",
+      "reported_at": "2026-12-05T03:19:48.521759"
+    },
+    "43130550": {
+      "title": "Population pharmacokinetics and ethnic sensitivity of cefiderocol in Chinese adults, with PK/PD and exposure-response assessment in Chinese patients with complicated urinary tract infections.",
+      "reported_at": "2026-12-05T03:19:48.521759"
+    },
+    "43110221": {
+      "title": "Meropenem/vaborbactam dosing by continuous infusion may optimize aggressive joint PK/PD target attainment against KPC-producing Enterobacterales infections in critically ill patients.",
+      "reported_at": "2026-12-05T03:19:48.521759"
+    },
+    "43106416": {
+      "title": "Pharmacokinetics of Drugs in Pregnancies Complicated by Fetal Growth Restriction.",
+      "reported_at": "2026-12-05T03:19:48.521759"
     }
   }
 }
