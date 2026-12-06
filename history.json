@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41825533": {
-      "title": "Clinical factors associated with central line-associated bloodstream infections in hospitalized dialysis patients.",
-      "reported_at": "2026-06-08T23:09:35.180317"
-    },
-    "41421794": {
-      "title": "Tailoring clinical decision support for rural hospitals: A qualitative pilot study of accessing infectious disease expertise for Staphylococcus aureus bacteremia.",
-      "reported_at": "2026-06-08T23:09:35.180317"
-    },
-    "41785728": {
-      "title": "Impact of HbA1c levels on time to blood culture positivity in bacterial bloodstream infections.",
-      "reported_at": "2026-06-08T23:09:35.180317"
-    },
-    "42238380": {
-      "title": "Endocarditis Due to <i>Scedosporium</i> spp and <i>Lomentospora prolificans</i>: Case Series and Literature Review.",
-      "reported_at": "2026-06-08T23:09:35.180317"
-    },
-    "42059378": {
-      "title": "Treatment outcomes of combination versus monotherapy in <i>Stenotrophomonas maltophilia</i> bacteremia: a retrospective single-center analysis.",
-      "reported_at": "2026-06-08T23:09:35.180317"
-    },
     "42262084": {
       "title": "Anti-Methicillin-Resistant Staphylococcus aureus (MRSA) Cephalosporins Plus Daptomycin as Initial Therapy for MRSA Bacteremia: Does a \"Hit Hard and Fast\" Strategy Improve Outcomes?",
       "reported_at": "2026-06-09T23:15:11.962513"
@@ -3059,6 +3039,26 @@
     "43106416": {
       "title": "Pharmacokinetics of Drugs in Pregnancies Complicated by Fetal Growth Restriction.",
       "reported_at": "2026-12-05T03:19:48.521759"
+    },
+    "42673984": {
+      "title": "Nirmatrelvir-ritonavir targeting viral persistence in post-COVID-19 condition (long COVID) in the USA (RECOVER-VITAL): a randomised, double-blind, placebo-controlled, phase 2 trial.",
+      "reported_at": "2026-12-06T02:59:11.904951"
+    },
+    "42684248": {
+      "title": "Influenza Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+      "reported_at": "2026-12-06T02:59:11.904951"
+    },
+    "42684258": {
+      "title": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+      "reported_at": "2026-12-06T02:59:11.904951"
+    },
+    "42114722": {
+      "title": "Evaluation of persistence of Candidozyma auris colonization.",
+      "reported_at": "2026-12-06T02:59:11.904951"
+    },
+    "43132745": {
+      "title": "Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023-2024.",
+      "reported_at": "2026-12-06T02:59:11.904951"
     }
   }
 }
