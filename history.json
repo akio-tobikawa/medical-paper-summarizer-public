@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42262084": {
-      "title": "Anti-Methicillin-Resistant Staphylococcus aureus (MRSA) Cephalosporins Plus Daptomycin as Initial Therapy for MRSA Bacteremia: Does a \"Hit Hard and Fast\" Strategy Improve Outcomes?",
-      "reported_at": "2026-06-09T23:15:11.962513"
-    },
-    "42250757": {
-      "title": "The Impact of Colistin MIC on Clinical Failure and Mortality: Insights from the OVERCOME Trial.",
-      "reported_at": "2026-06-09T23:15:11.962513"
-    },
-    "42262127": {
-      "title": "Using biofilm-targeting local antibiotics to treat recalcitrant medical device-associated infections: driveline infection as a model.",
-      "reported_at": "2026-06-09T23:15:11.962513"
-    },
-    "42227749": {
-      "title": "Mortality and Length of Stay Associated With Community-Acquired Escherichia coli and Staphylococcus aureus Bloodstream Infections: An Observational Study in 9 Low- and Middle-Income Countries.",
-      "reported_at": "2026-06-09T23:15:11.962513"
-    },
-    "42227050": {
-      "title": "Advancing Clinical Evidence in Infectious Diseases: An Infectious Diseases Clinical Trials Network for Asia, the \"Antimicrobial Resistance Hot Zone\".",
-      "reported_at": "2026-06-09T23:15:11.962513"
-    },
     "42252971": {
       "title": "Updating CMV protocols in lung transplant patients: a single-center case study modeling use of generative AI for antimicrobial stewardship protocol development and economic impact analysis.",
       "reported_at": "2026-06-10T23:21:50.345939"
@@ -3059,6 +3039,26 @@
     "43132745": {
       "title": "Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023-2024.",
       "reported_at": "2026-12-06T02:59:11.904951"
+    },
+    "42264033": {
+      "title": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts-a post-hoc subgroup analysis of the Bacteremia Antibiotic Length Actually Needed For Clinical Effectiveness (BALANCE) randomized clinical trial.",
+      "reported_at": "2026-12-07T03:01:49.257826"
+    },
+    "43132089": {
+      "title": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial.",
+      "reported_at": "2026-12-07T03:01:49.257826"
+    },
+    "42140589": {
+      "title": "Risk prediction models for central venous catheter-related bloodstream infections in continuous blood purification: a systematic review and meta-analysis.",
+      "reported_at": "2026-12-07T03:01:49.257826"
+    },
+    "43138030": {
+      "title": "Variation in HLA-DRB1 Binding Pocket 4 Reduces T-Cell Response and Increases Staphylococcus aureus Bacteremia Risk.",
+      "reported_at": "2026-12-07T03:01:49.257826"
+    },
+    "43052251": {
+      "title": "Livestock-Associated Methicillin-Susceptible Staphylococcus aureus Bacteremia, Denmark, 2007-2023.",
+      "reported_at": "2026-12-07T03:01:49.257826"
     }
   }
 }
