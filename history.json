@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42252971": {
-      "title": "Updating CMV protocols in lung transplant patients: a single-center case study modeling use of generative AI for antimicrobial stewardship protocol development and economic impact analysis.",
-      "reported_at": "2026-06-10T23:21:50.345939"
-    },
-    "42268496": {
-      "title": "Volume control but structural imbalance: AWaRe-based assessment of antimicrobial stewardship in Shanghai, China (2016-2024).",
-      "reported_at": "2026-06-10T23:21:50.345939"
-    },
-    "42172435": {
-      "title": "Point-Counterpoint: The \"obsoletogram\"-are annual hospital antibiograms still relevant?",
-      "reported_at": "2026-06-10T23:21:50.345939"
-    },
     "42214397": {
       "title": "Efficacy and safety of the CD40 ligand inhibitor dapirolizumab pegol in systemic lupus erythematosus (PHOENYCS GO): a randomised, double-blind, placebo-controlled, phase 3 trial.",
       "reported_at": "2026-06-11T23:17:23.429601"
@@ -3059,6 +3047,26 @@
     "43052251": {
       "title": "Livestock-Associated Methicillin-Susceptible Staphylococcus aureus Bacteremia, Denmark, 2007-2023.",
       "reported_at": "2026-12-07T03:01:49.257826"
+    },
+    "43130974": {
+      "title": "Impact of antimicrobial stewardship programmes in patients with haematological disorders: a systematic review and meta-analysis.",
+      "reported_at": "2026-12-08T07:26:19.662793"
+    },
+    "43139056": {
+      "title": "Clinical implications of antimicrobial resistance in armed conflicts.",
+      "reported_at": "2026-12-08T07:26:19.662793"
+    },
+    "42419333": {
+      "title": "The spread of sexually transmissible drug-resistant shigellosis in England: a genomic epidemiology study.",
+      "reported_at": "2026-12-08T07:26:19.662793"
+    },
+    "42372949": {
+      "title": "Efficacy and safety of a radiographic severity-stratified all-oral short treatment regimen for multidrug/rifampicin-resistant tuberculosis in China: an open-label, multicentre, randomised controlled, noninferiority trial.",
+      "reported_at": "2026-12-08T07:26:19.662793"
+    },
+    "43146862": {
+      "title": "Tritrpticin analogs penetrate bacterial and fungal biofilms and provide broad spectrum protection to <i>Galleria mellonella</i> through both pathogen lysis and host-associated antioxidative response.",
+      "reported_at": "2026-12-08T07:26:19.662793"
     }
   }
 }
