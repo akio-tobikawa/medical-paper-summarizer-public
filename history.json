@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42214397": {
-      "title": "Efficacy and safety of the CD40 ligand inhibitor dapirolizumab pegol in systemic lupus erythematosus (PHOENYCS GO): a randomised, double-blind, placebo-controlled, phase 3 trial.",
-      "reported_at": "2026-06-11T23:17:23.429601"
-    },
-    "42262489": {
-      "title": "Continuing Vs. Withholding Home Beta-Blockers at Admission for Suspected Infection: A Target Trial Emulation.",
-      "reported_at": "2026-06-11T23:17:23.429601"
-    },
-    "42265772": {
-      "title": "Monitoring T-cell function in septic shock: one-year experience with a fully automated assay.",
-      "reported_at": "2026-06-11T23:17:23.429601"
-    },
-    "42235013": {
-      "title": "All-Oral Treatment of Newly Diagnosed Acute Myeloid Leukemia.",
-      "reported_at": "2026-06-11T23:17:23.429601"
-    },
-    "42267870": {
-      "title": "International Validation of Temperature-Trajectory Sepsis Subphenotypes With Longitudinal Immune and Coagulation Patterns and Its Implications for Immunoglobulin Therapy.",
-      "reported_at": "2026-06-11T23:17:23.429601"
-    },
     "41728845": {
       "title": "Nationwide 30-Day Surgical Outcomes in Korea: An Interim Analysis of the Korean Quality Improvement Platform in Surgery.",
       "reported_at": "2026-06-12T23:11:53.802664"
@@ -3067,6 +3047,22 @@
     "43146862": {
       "title": "Tritrpticin analogs penetrate bacterial and fungal biofilms and provide broad spectrum protection to <i>Galleria mellonella</i> through both pathogen lysis and host-associated antioxidative response.",
       "reported_at": "2026-12-08T07:26:19.662793"
+    },
+    "43132143": {
+      "title": "Evaluation of PEN-FAST Score Utilization in Inpatient Penicillin Allergy Delabeling: The Multicenter EvuPen Study.",
+      "reported_at": "2026-12-09T06:22:09.789387"
+    },
+    "43128019": {
+      "title": "A multicenter analysis of indeterminate urine cultures: incidence, repeat testing, and concurrent antimicrobial use.",
+      "reported_at": "2026-12-09T06:22:09.789387"
+    },
+    "43152543": {
+      "title": "Aztreonam-avibactam for infections caused by metallo-beta-lactamase-producing Enterobacterales.",
+      "reported_at": "2026-12-09T06:22:09.789387"
+    },
+    "43136227": {
+      "title": "Trends in bacterial respiratory infections in the U.S. Navy Personnel at the United States Naval Academy, 2023-2025: epidemiology, testing, and antimicrobial prescription practices.",
+      "reported_at": "2026-12-09T06:22:09.789387"
     }
   }
 }
