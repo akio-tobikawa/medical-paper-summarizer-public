@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "41728845": {
-      "title": "Nationwide 30-Day Surgical Outcomes in Korea: An Interim Analysis of the Korean Quality Improvement Platform in Surgery.",
-      "reported_at": "2026-06-12T23:11:53.802664"
-    },
     "42274636": {
       "title": "Nemonoxacin pharmacokinetics/pharmacodynamics against <i>Escherichia coli</i> in an <i>in vitro</i> dynamic urinary tract infection model.",
       "reported_at": "2026-06-13T22:58:49.687016"
@@ -3063,6 +3059,10 @@
     "43136227": {
       "title": "Trends in bacterial respiratory infections in the U.S. Navy Personnel at the United States Naval Academy, 2023-2025: epidemiology, testing, and antimicrobial prescription practices.",
       "reported_at": "2026-12-09T06:22:09.789387"
+    },
+    "43160495": {
+      "title": "Bacillus circulans Outbreak in a Neonatal Intensive Care Unit: Clinical Features, Antimicrobial Susceptibility, Environmental Investigation, and Control Measures.",
+      "reported_at": "2026-12-10T10:06:58.411056"
     }
   }
 }
