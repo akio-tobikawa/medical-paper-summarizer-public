@@ -1,45 +1,5 @@
 {
   "reported_pmids": {
-    "42274636": {
-      "title": "Nemonoxacin pharmacokinetics/pharmacodynamics against <i>Escherichia coli</i> in an <i>in vitro</i> dynamic urinary tract infection model.",
-      "reported_at": "2026-06-13T22:58:49.687016"
-    },
-    "42268236": {
-      "title": "Why intrinsic reduced susceptibility in rare fungal pathogens should be differentiated from intrinsic resistance: an ISHAM conceptual framework and narrative review.",
-      "reported_at": "2026-06-13T22:58:49.687016"
-    },
-    "42274818": {
-      "title": "Population pharmacokinetics of unbound imipenem in critically ill patients: a comparison of five renal function estimators for PK/PD-guided dosing.",
-      "reported_at": "2026-06-13T22:58:49.687016"
-    },
-    "42283568": {
-      "title": "A novel meropenem dosing strategy for Outpatient Parenteral Antimicrobial Therapy (OPAT): a pilot pharmacokinetic/pharmacodynamic study in non-critically ill patients.",
-      "reported_at": "2026-06-13T22:58:49.687016"
-    },
-    "42285314": {
-      "title": "Exploratory Study on Colistin Sulfate Pharmacokinetics and Safety in Critically Ill Elderly Patients.",
-      "reported_at": "2026-06-13T22:58:49.687016"
-    },
-    "42281450": {
-      "title": "Clinical Impact of the BIOFIRE® FILMARRAY® Pneumonia Panel in the Veterans Affairs Healthcare System: A Difference-in-Differences Study.",
-      "reported_at": "2026-06-14T23:03:11.191575"
-    },
-    "42059612": {
-      "title": "Diagnostic value of galactomannan in tracheobronchial aspirate for <i>Aspergillus</i> infection in lung transplant recipients (the GALACTBAS study).",
-      "reported_at": "2026-06-14T23:03:11.191575"
-    },
-    "42276233": {
-      "title": "Nosocomial SARS-CoV-2 Infection in Patients with Cancer: A Four-Year Experience From a Tertiary Cancer Center.",
-      "reported_at": "2026-06-14T23:03:11.191575"
-    },
-    "42283218": {
-      "title": "Proof-of-Concept Phase 2a Trial of VH4524184 (VH-184), an Emerging Third-Generation Integrase Strand Transfer Inhibitor With an Enhanced Resistance Profile.",
-      "reported_at": "2026-06-14T23:03:11.191575"
-    },
-    "42284037": {
-      "title": "Mucorales PCR for the rapid diagnosis of mucormycosis: 6 years of testing in a national reference laboratory and tertiary hospital.",
-      "reported_at": "2026-06-14T23:03:11.191575"
-    },
     "42294718": {
       "title": "Evaluation of Q-linea ASTar rapid phenotypic antimicrobial susceptibility testing and potential impact in patients with gram-negative bloodstream infections.",
       "reported_at": "2026-06-15T23:42:35.564993"
@@ -3063,6 +3023,26 @@
     "43160495": {
       "title": "Bacillus circulans Outbreak in a Neonatal Intensive Care Unit: Clinical Features, Antimicrobial Susceptibility, Environmental Investigation, and Control Measures.",
       "reported_at": "2026-12-10T10:06:58.411056"
+    },
+    "43165129": {
+      "title": "Pharmacokinetics of Tobramycin in Children and Adults with Cystic Fibrosis: Time to Move Towards Evidence-Based Dosing.",
+      "reported_at": "2026-12-12T11:43:25.987339"
+    },
+    "43158788": {
+      "title": "Population Pharmacokinetic Modeling of Cibenzoline and Development of a Model-Informed Precision Dosing Tool in Predominantly Older Japanese Patients: A Multicenter Study.",
+      "reported_at": "2026-12-12T11:43:25.987339"
+    },
+    "43165128": {
+      "title": "Systematic Review of Population Pharmacokinetic Models of Etoposide: Covariates, Model Quality, and Clinical Implications.",
+      "reported_at": "2026-12-12T11:43:25.987339"
+    },
+    "43165125": {
+      "title": "Machine Learning, Population Pharmacokinetics, or Both? A Systematic Review of Comparative Predictive Performance for Precision Dosing.",
+      "reported_at": "2026-12-12T11:43:25.987339"
+    },
+    "43142442": {
+      "title": "Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.",
+      "reported_at": "2026-12-12T11:43:25.987339"
     }
   }
 }
