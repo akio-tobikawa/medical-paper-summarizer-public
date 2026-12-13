@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42294718": {
-      "title": "Evaluation of Q-linea ASTar rapid phenotypic antimicrobial susceptibility testing and potential impact in patients with gram-negative bloodstream infections.",
-      "reported_at": "2026-06-15T23:42:35.564993"
-    },
-    "42295348": {
-      "title": "Phage-derived endolysin prevents dissemination of methicillin resistant <i>Staphylococcus aureus</i> during oral co-infection with <i>Candida albicans</i>.",
-      "reported_at": "2026-06-15T23:42:35.564993"
-    },
-    "42283553": {
-      "title": "Comparison of effectiveness and safety of cefoperazone-sulbactam versus ceftriaxone and flomoxef in acute cholangitis: a multicenter retrospective study.",
-      "reported_at": "2026-06-15T23:42:35.564993"
-    },
-    "42295645": {
-      "title": "Clinical characteristics, antimicrobial susceptibility, and predictors of mortality in Streptococcus suis infection: a retrospective cohort study.",
-      "reported_at": "2026-06-15T23:42:35.564993"
-    },
-    "42171454": {
-      "title": "Performance of the LIAISON PLEX gram-negative blood culture assay for identifying bacterial pathogens and resistance genes in blood cultures.",
-      "reported_at": "2026-06-15T23:42:35.564993"
-    },
     "42294729": {
       "title": "Whole-genome sequencing of <i>Staphylococcus aureus</i> isolates after a decade-long decline in MRSA prevalence at a university referral hospital in Guadalajara, Mexico: clonal concentration in MRSA and greater genetic diversity in MSSA.",
       "reported_at": "2026-06-16T23:19:17.856654"
@@ -3043,6 +3023,26 @@
     "43142442": {
       "title": "Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.",
       "reported_at": "2026-12-12T11:43:25.987339"
+    },
+    "43147590": {
+      "title": "2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Infants, Children, and Adolescents.",
+      "reported_at": "2026-12-13T09:27:41.222961"
+    },
+    "43143095": {
+      "title": "Ibrexafungerp and SCY-247: First- and Second-generation Antifungal Triterpenes.",
+      "reported_at": "2026-12-13T09:27:41.222961"
+    },
+    "43143098": {
+      "title": "Mechanistic Diversification in Antifungal Drug Discovery: Beyond Cell Wall and Ergosterol Targets.",
+      "reported_at": "2026-12-13T09:27:41.222961"
+    },
+    "43160300": {
+      "title": "Two Pathogens, many faces: Pathogen, host, and clinical heterogeneity of cytomegalovirus and Candida infections.",
+      "reported_at": "2026-12-13T09:27:41.222961"
+    },
+    "43143096": {
+      "title": "Molding the Future of Antifungal Therapy: Q&A on Olorofim.",
+      "reported_at": "2026-12-13T09:27:41.222961"
     }
   }
 }
