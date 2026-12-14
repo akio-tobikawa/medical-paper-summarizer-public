@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42294729": {
-      "title": "Whole-genome sequencing of <i>Staphylococcus aureus</i> isolates after a decade-long decline in MRSA prevalence at a university referral hospital in Guadalajara, Mexico: clonal concentration in MRSA and greater genetic diversity in MSSA.",
-      "reported_at": "2026-06-16T23:19:17.856654"
-    },
-    "41967089": {
-      "title": "Asymptomatic Screening for Neisseria gonorrhoeae Among Gay and Bisexual Men Attending Public Sexual Health Services in Australia and Associations With Patterns of Ceftriaxone Consumption: A Retrospective Observational Study.",
-      "reported_at": "2026-06-16T23:19:17.856654"
-    },
-    "42267836": {
-      "title": "Leucine degradation metabolite ratio as a measure of meropenem susceptibility in carbapenem-resistant <i>Klebsiella pneumoniae</i>.",
-      "reported_at": "2026-06-16T23:19:17.856654"
-    },
-    "42267804": {
-      "title": "Molecular characteristics and analysis of drug resistance-virulence correlation of carbapenem-resistant <i>Klebsiella pneumoniae</i> in northern Henan region.",
-      "reported_at": "2026-06-16T23:19:17.856654"
-    },
-    "42296975": {
-      "title": "Effect of a community-based behavioural intervention bundle to improve antibiotic use and patient management in Burkina Faso and DR Congo (CABU-EICO): a cluster-randomised controlled trial.",
-      "reported_at": "2026-06-16T23:19:17.856654"
-    },
     "42276231": {
       "title": "Impact of a Clinical Pathway-Based Antimicrobial Stewardship Program on Surgical Antibiotic Prophylaxis in Pediatric Surgery: An Uncontrolled Pre-Post Quasi-Experimental Study.",
       "reported_at": "2026-06-17T23:19:04.190785"
@@ -3043,6 +3023,18 @@
     "43143096": {
       "title": "Molding the Future of Antifungal Therapy: Q&A on Olorofim.",
       "reported_at": "2026-12-13T09:27:41.222961"
+    },
+    "43160497": {
+      "title": "Antibiotic Prophylaxis Change in Liver Transplant Patients: A 10-Year Retrospective Study.",
+      "reported_at": "2026-12-14T09:50:19.233276"
+    },
+    "43148835": {
+      "title": "Outcomes with Standard- and High-Dose Oral Amoxicillin-Clavulanate for Treatment of Enterobacterales Bloodstream Infection: A Retrospective Cohort Study.",
+      "reported_at": "2026-12-14T09:50:19.233276"
+    },
+    "43158368": {
+      "title": "Pharmacists as diagnostic stewardship partners: clinician preferences for collaborative, workflow-integrated interventions.",
+      "reported_at": "2026-12-14T09:50:19.233276"
     }
   }
 }
