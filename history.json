@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42276231": {
-      "title": "Impact of a Clinical Pathway-Based Antimicrobial Stewardship Program on Surgical Antibiotic Prophylaxis in Pediatric Surgery: An Uncontrolled Pre-Post Quasi-Experimental Study.",
-      "reported_at": "2026-06-17T23:19:04.190785"
-    },
-    "42284772": {
-      "title": "Optimal screening strategies, colonization rates, and antimicrobial resistance within a newly implemented organized group B Streptococcus screening program in Slovenia.",
-      "reported_at": "2026-06-17T23:19:04.190785"
-    },
-    "42297048": {
-      "title": "Impact of a Multidisciplinary Intervention and Preoperative Antibiotic Room on Surgical Antimicrobial Prophylaxis Compliance: A Quasi-Experimental Pre-Post Study.",
-      "reported_at": "2026-06-17T23:19:04.190785"
-    },
-    "42285312": {
-      "title": "Reproducibility of AI-Generated Antibiotic Recommendations in Standardized Clinical Scenarios: A Proof-of-Concept Experimental Study.",
-      "reported_at": "2026-06-17T23:19:04.190785"
-    },
-    "42283562": {
-      "title": "Molecular epidemiology and emerging <i>tet</i>(X)-associated resistance of <i>Elizabethkingia</i> spp. in Taiwan, 2016-2022.",
-      "reported_at": "2026-06-17T23:19:04.190785"
-    },
     "42295241": {
       "title": "Development and validation of a rabbit model of <i>Pseudomonas aeruginosa</i> hyperdynamic septic shock for preclinical drug development.",
       "reported_at": "2026-06-18T23:41:00.708182"
@@ -3035,6 +3015,26 @@
     "43158368": {
       "title": "Pharmacists as diagnostic stewardship partners: clinician preferences for collaborative, workflow-integrated interventions.",
       "reported_at": "2026-12-14T09:50:19.233276"
+    },
+    "43152575": {
+      "title": "Epidemiological trends and antimicrobial resistance among bacterial isolates from ICU patients at a tertiary hospital in Eastern China: an 8-year surveillance study.",
+      "reported_at": "2026-12-15T15:57:32.984063"
+    },
+    "43166712": {
+      "title": "Healthcare workers attire serve as reservoirs for extensively drug-resistant ST2 and strong-biofilm-forming ST150 Acinetobacter baumannii clones.",
+      "reported_at": "2026-12-15T15:57:32.984063"
+    },
+    "43155368": {
+      "title": "In vitro activity of cefepime in urine a​gainst multidrug-resistant Enterobacterales.",
+      "reported_at": "2026-12-15T15:57:32.984063"
+    },
+    "42961035": {
+      "title": "Performance of mCIM/eCIM in <i>Enterobacterales</i> strains co-encoding NDM and OXA-48-like carbapenemases from South India.",
+      "reported_at": "2026-12-15T15:57:32.984063"
+    },
+    "43154400": {
+      "title": "Changes in Nasal MRSA and MSSA Carriage Among Hospitalised Patients Before, During and After the COVID-19 Pandemic: A Ten-year Retrospective Surveillance Study.",
+      "reported_at": "2026-12-15T15:57:32.984063"
     }
   }
 }
