@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42309465": {
-      "title": "Double-dose versus single-dose perioperative prophylactic antibiotics and surgical site infection in patients weighing ≥ 80 kg undergoing gastrointestinal surgery: a propensity score-matched study.",
-      "reported_at": "2026-06-19T22:50:16.418573"
-    },
-    "42314879": {
-      "title": "Surgical Site Infections in Spine Surgery: A Retrospective Study of 1,578 Procedures with Identification of Tattooed Skin as a Novel Risk Factor Associated with Surgical Site Infection.",
-      "reported_at": "2026-06-19T22:50:16.418573"
-    },
     "42294720": {
       "title": "PK/PD study of vancomycin in enterococcal infections: efficacy and safety assessment under the guidance of TDM.",
       "reported_at": "2026-06-20T23:02:06.320245"
@@ -3035,6 +3027,18 @@
     "43183143": {
       "title": "Molecular epidemiology of carbapenem-resistant <i>Klebsiella pneumoniae</i> with high-level resistance to eravacycline in Guangdong Province, China.",
       "reported_at": "2026-12-16T09:44:42.445926"
+    },
+    "43187779": {
+      "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial.",
+      "reported_at": "2026-12-17T02:02:24.629467"
+    },
+    "43187780": {
+      "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial.",
+      "reported_at": "2026-12-17T02:02:24.629467"
+    },
+    "43193756": {
+      "title": "Independent risk factors for mortality in candidemia: prognostic value of time to blood-culture positivity and derivation of the MADRID mortality score.",
+      "reported_at": "2026-12-17T02:02:24.629467"
     }
   }
 }
