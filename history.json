@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42308484": {
-      "title": "Cefazolin for Methicillin-Susceptible <i>Staphylococcus aureus</i> Bacteremia.",
-      "reported_at": "2026-06-22T23:15:15.500471"
-    },
-    "42320887": {
-      "title": "Diagnostic and prognostic relevance of valve strands in patients with suspected infective endocarditis.",
-      "reported_at": "2026-06-22T23:15:15.500471"
-    },
-    "42313397": {
-      "title": "Fosfomycin as Oral Transition Therapy Versus Continued Intravenous β-Lactams for Complicated Urinary Tract Infections Caused by Extended-Spectrum β-Lactamase-Producing Enterobacterales: A Multicenter, Open-Label, Randomized Controlled Trial.",
-      "reported_at": "2026-06-22T23:15:15.500471"
-    },
-    "42320676": {
-      "title": "Association of a context-adapted multimodal infection prevention intervention with surgical-site and bloodstream infection rates in a resource-constrained hospital: an interrupted time-series study.",
-      "reported_at": "2026-06-22T23:15:15.500471"
-    },
-    "42294708": {
-      "title": "Public health data collected by PulseNet support a role for <i>spv</i> genes in cases of bacteremia caused by <i>Salmonella</i> Typhimurium and I 4,[5],12:i:",
-      "reported_at": "2026-06-22T23:15:15.500471"
-    },
     "42307222": {
       "title": "Genomic analysis of antimicrobial resistance and virulence among gram-negative bloodstream isolates from Lebanon.",
       "reported_at": "2026-06-23T23:03:57.169312"
@@ -3019,6 +2999,26 @@
     "43210083": {
       "title": "Pharmacokinetics and safety of alimatravir in adults with moderate or severe renal impairment.",
       "reported_at": "2026-12-19T01:02:54.726141"
+    },
+    "43198583": {
+      "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
+      "reported_at": "2026-12-20T00:24:51.019465"
+    },
+    "43211831": {
+      "title": "Combining arbidol (umifenovir) with oseltamivir in patients with respiratory failure caused by severe influenza (STAR): a randomized, double-blind, placebo-controlled trial.",
+      "reported_at": "2026-12-20T00:24:51.019465"
+    },
+    "42872958": {
+      "title": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial.",
+      "reported_at": "2026-12-20T00:24:51.019465"
+    },
+    "43192597": {
+      "title": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+      "reported_at": "2026-12-20T00:24:51.019465"
+    },
+    "43183227": {
+      "title": "Hospitalizations and Complications in Chinese Pediatric Influenza Outpatients with Baloxavir marboxil or Oseltamivir: A Multicenter, Retrospective, Cohort Study.",
+      "reported_at": "2026-12-20T00:24:51.019465"
     }
   }
 }
