@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42338985": {
-      "title": "Application of a Novel Desirability of Outcome Ranking Endpoint Incorporating a Framework for Resistance Assessment and Microbiologic Evaluation in Antibiotic Trials: A Proof-of-Concept in a Post Hoc Analysis of the BALANCE Trial.",
-      "reported_at": "2026-06-24T23:00:36.378956"
-    },
-    "42338239": {
-      "title": "Exploring unconventional antimicrobial stewardship models: options beyond traditional prospective audit and feedback.",
-      "reported_at": "2026-06-24T23:00:36.378956"
-    },
-    "42320677": {
-      "title": "Simulating interventions to prevent gastro-intestinal transmission of Clostridioides difficile and antimicrobial-resistant bacteria in healthcare settings: a model calibration study.",
-      "reported_at": "2026-06-24T23:00:36.378956"
-    },
-    "42320895": {
-      "title": "Challenging Weight-Tiered Antibiotic Prophylaxis in Obese Patients Undergoing Colorectal Surgery Using CT-Derived Body Composition.",
-      "reported_at": "2026-06-24T23:00:36.378956"
-    },
-    "42324607": {
-      "title": "Diagnostic stewardship perceptions and practices among microbiology laboratories: a national survey from the American Society for Microbiology.",
-      "reported_at": "2026-06-24T23:00:36.378956"
-    },
     "42343425": {
       "title": "On the inevitability of microvascular failure in septic shock and other vasodilatory conditions.",
       "reported_at": "2026-06-25T23:12:26.698716"
@@ -3019,6 +2999,26 @@
     "43186970": {
       "title": "Riding the COVID-19 Pandemic Waves: Evaluation of CLABSI and CAUTI Trends at 83 Hospitals.",
       "reported_at": "2026-12-21T00:56:18.514767"
+    },
+    "43211517": {
+      "title": "Imipenem/Cilastatin/Relebactam for severe gram-negative infections in critically Ill patients: a real-world retrospective cohort study.",
+      "reported_at": "2026-12-22T03:02:18.399887"
+    },
+    "43198638": {
+      "title": "Assessment Of Priorities And Challenges For Peer-To-Peer Exchange Among Infection Prevention And Control Professionals In Europe.",
+      "reported_at": "2026-12-22T03:02:18.399887"
+    },
+    "43198637": {
+      "title": "Rapid recolonisation after targeted sink-plumbing replacement in a hospital with widespread drainage contamination by carbapenemase-producing organisms.",
+      "reported_at": "2026-12-22T03:02:18.399887"
+    },
+    "43212321": {
+      "title": "Bacterial recovery and antimicrobial resistance phenotypes in pediatric sputum cultures: an eight-year retrospective laboratory study.",
+      "reported_at": "2026-12-22T03:02:18.399887"
+    },
+    "43220781": {
+      "title": "A microbiome-independent fecal resistome effect of ceftiofur treatment in dairy cows with metritis.",
+      "reported_at": "2026-12-22T03:02:18.399887"
     }
   }
 }
