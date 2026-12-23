@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42343425": {
-      "title": "On the inevitability of microvascular failure in septic shock and other vasodilatory conditions.",
-      "reported_at": "2026-06-25T23:12:26.698716"
-    },
-    "42323608": {
-      "title": "Comparative efficacy and safety of extended versus continuous infusion of beta-lactam antibiotics for severe infection: a network meta-analysis of randomized trials.",
-      "reported_at": "2026-06-25T23:12:26.698716"
-    },
-    "42347268": {
-      "title": "Ventilator-Associated Pneumonia (VAP) Prevention Bundle: A Multicenter Cross-Sectional Saudi Study to Assess Knowledge, Adherence, and Perceived Barriers Among ICU Practitioners in Hail Region.",
-      "reported_at": "2026-06-25T23:12:26.698716"
-    },
-    "42342037": {
-      "title": "A scoping review of oral care protocols for preventing non-ventilator hospital-acquired pneumonia in hospital settings (Part 2): factors influencing the implementation of oral hygiene care.",
-      "reported_at": "2026-06-25T23:12:26.698716"
-    },
-    "42314878": {
-      "title": "Evaluation of the effectiveness of oral hygiene protocols adopted for the prevention of ventilator-associated pneumonia and mortality in the Adult Intensive Care Unit - A systematic review.",
-      "reported_at": "2026-06-25T23:12:26.698716"
-    },
     "42363833": {
       "title": "Three fluoroquinolones with different epithelial lining fluid penetration in a murine lung infection model: an experimental site-specific PK/PD study.",
       "reported_at": "2026-06-27T22:58:29.100492"
@@ -3019,6 +2999,26 @@
     "43220781": {
       "title": "A microbiome-independent fecal resistome effect of ceftiofur treatment in dairy cows with metritis.",
       "reported_at": "2026-12-22T03:02:18.399887"
+    },
+    "43225572": {
+      "title": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
+      "reported_at": "2026-12-23T01:59:32.753566"
+    },
+    "43223452": {
+      "title": "Rapid diagnostic tests for bacterial infections: what evidence supports routine use? A systematic review and meta-analysis.",
+      "reported_at": "2026-12-23T01:59:32.753566"
+    },
+    "43198585": {
+      "title": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.",
+      "reported_at": "2026-12-23T01:59:32.753566"
+    },
+    "42320895": {
+      "title": "Challenging Weight-Tiered Antibiotic Prophylaxis in Obese Patients Undergoing Colorectal Surgery Using Computed Tomography-Derived Body Composition.",
+      "reported_at": "2026-12-23T01:59:32.753566"
+    },
+    "43207553": {
+      "title": "Persistent multi-facility <i>Candida auris</i> transmission with concurrent Clade I and Clade III clusters despite layered containment measures.",
+      "reported_at": "2026-12-23T01:59:32.753566"
     }
   }
 }
