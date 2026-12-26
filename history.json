@@ -1,45 +1,5 @@
 {
   "reported_pmids": {
-    "42363833": {
-      "title": "Three fluoroquinolones with different epithelial lining fluid penetration in a murine lung infection model: an experimental site-specific PK/PD study.",
-      "reported_at": "2026-06-27T22:58:29.100492"
-    },
-    "42360175": {
-      "title": "Isavuconazole as primary antifungal prophylaxis in pediatric hematological patients: a clinical and pharmacokinetic analysis.",
-      "reported_at": "2026-06-27T22:58:29.100492"
-    },
-    "42363831": {
-      "title": "Population pharmacokinetics of dalbavancin: external validation, model averaging, and implications for precision dosing in prolonged therapy.",
-      "reported_at": "2026-06-27T22:58:29.100492"
-    },
-    "42337221": {
-      "title": "ALBI Grade is a Determinant of Lenvatinib Pharmacokinetics, Efficacy, and Toxicities in Japanese Patients with Hepatocellular Carcinoma.",
-      "reported_at": "2026-06-27T22:58:29.100492"
-    },
-    "42341796": {
-      "title": "Safety, pharmacokinetics, and exploratory efficacy of the oral ghrelin receptor agonist AC01 in heart failure with reduced ejection fraction (GOAL-HF1): a randomised, double-blind, placebo-controlled, phase 1b/2a study.",
-      "reported_at": "2026-06-27T22:58:29.100492"
-    },
-    "42350642": {
-      "title": "Teclistamab-based induction treatment in transplant-eligible, newly diagnosed multiple myeloma: a phase 2 trial.",
-      "reported_at": "2026-06-28T22:58:18.023440"
-    },
-    "42344786": {
-      "title": "Severe Hospitalization-Requiring Viral Infection With Influenza or COVID-19: Metabolic Pathway Analysis.",
-      "reported_at": "2026-06-28T22:58:18.023440"
-    },
-    "42348119": {
-      "title": "Unraveling clade-specific differences in Candida auris: evolution, adaptation, and pathogenicity.",
-      "reported_at": "2026-06-28T22:58:18.023440"
-    },
-    "42365321": {
-      "title": "Decoding candidemia in critically ill patients: unsupervised clustering identifies three unique phenotypes.",
-      "reported_at": "2026-06-28T22:58:18.023440"
-    },
-    "42363837": {
-      "title": "Identification of key metabolic enzymes involved in the activation of obeldesivir and remdesivir to the active triphosphate metabolite.",
-      "reported_at": "2026-06-28T22:58:18.023440"
-    },
     "42349659": {
       "title": "Qualitative analyses of contributing factors to central line-associated bloodstream infections and catheter-associated urinary tract infections during the COVID-19 pandemic.",
       "reported_at": "2026-06-29T22:50:43.674840"
@@ -3039,6 +2999,22 @@
     "43205579": {
       "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
       "reported_at": "2026-12-24T02:13:29.725562"
+    },
+    "43226799": {
+      "title": "A dual-site neutropenic mouse thigh-kidney infection model enables simultaneous PK/PD characterization of the non-hydroxymate LpxC inhibitor, FG-960, for gram-negative urinary tract infection.",
+      "reported_at": "2026-12-26T02:01:53.205459"
+    },
+    "43231338": {
+      "title": "Exploring the Feasibility of Once-Daily Dolutegravir with Rifampicin in Paediatric HIV: The Role of Food, Developmental and Treatment-Related Factors.",
+      "reported_at": "2026-12-26T02:01:53.205459"
+    },
+    "43231118": {
+      "title": "A human PK-informed checkerboard framework for scalable meropenem-pralurbactam regimen screening.",
+      "reported_at": "2026-12-26T02:01:53.205459"
+    },
+    "43231337": {
+      "title": "Population Pharmacokinetics of Afatinib in Patients with Advanced Chordoma.",
+      "reported_at": "2026-12-26T02:01:53.205459"
     }
   }
 }
