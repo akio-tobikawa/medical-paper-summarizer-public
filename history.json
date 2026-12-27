@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42349659": {
-      "title": "Qualitative analyses of contributing factors to central line-associated bloodstream infections and catheter-associated urinary tract infections during the COVID-19 pandemic.",
-      "reported_at": "2026-06-29T22:50:43.674840"
-    },
-    "42360186": {
-      "title": "Colonization with extended-spectrum and AmpC β-lactamase-producing Enterobacterales and bacteremia risk in patients with acute leukemia who receive induction chemotherapy without fluoroquinolone prophylaxis.",
-      "reported_at": "2026-06-29T22:50:43.674840"
-    },
-    "42350857": {
-      "title": "Probiotic-associated Bacillus subtilis subsp. subtilis catheter-related bloodstream infection in a preterm infant: a caution for neonatal intensive care units.",
-      "reported_at": "2026-06-29T22:50:43.674840"
-    },
-    "42339957": {
-      "title": "Phenotypic and genotypic characterization of clinical <i>Staphylococcus lugdunensis</i> isolates: a French retrospective cohort study.",
-      "reported_at": "2026-06-29T22:50:43.674840"
-    },
     "42340569": {
       "title": "High prevalence of colistin heteroresistance in Pseudomonas aeruginosa bloodstream isolates and associated clinical factors.",
       "reported_at": "2026-06-30T23:05:49.389689"
@@ -3015,6 +2999,26 @@
     "43231337": {
       "title": "Population Pharmacokinetics of Afatinib in Patients with Advanced Chordoma.",
       "reported_at": "2026-12-26T02:01:53.205459"
+    },
+    "42240559": {
+      "title": "Metformin on the Presence of COVID-19 Symptoms 6 Months After Infection: The ACTIV-6 Randomized Clinical Trial.",
+      "reported_at": "2026-12-27T01:12:14.011340"
+    },
+    "43226778": {
+      "title": "The antifungal agent clioquinol, an 8-hydroxyquinoline, inhibits coenzyme Q (ubiquinone) biosynthesis in fungi.",
+      "reported_at": "2026-12-27T01:12:14.011340"
+    },
+    "43222711": {
+      "title": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.",
+      "reported_at": "2026-12-27T01:12:14.011340"
+    },
+    "42037548": {
+      "title": "Multisystem Inflammatory Syndrome in Children, United States, 2023-2024.",
+      "reported_at": "2026-12-27T01:12:14.011340"
+    },
+    "43226771": {
+      "title": "<i>In vitro</i> activity of SCY-247 against bloodstream and intra-abdominal <i>Candida</i> isolates using the EUCAST reference method: proposal of species-specific wild-type upper limits.",
+      "reported_at": "2026-12-27T01:12:14.011340"
     }
   }
 }
