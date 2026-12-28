@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42340569": {
-      "title": "High prevalence of colistin heteroresistance in Pseudomonas aeruginosa bloodstream isolates and associated clinical factors.",
-      "reported_at": "2026-06-30T23:05:49.389689"
-    },
-    "42377114": {
-      "title": "Genomic diversity and topical antimicrobial resistance in <i>Staphylococcus aureus</i> from clinical and carriage populations in the New York-New Jersey region.",
-      "reported_at": "2026-06-30T23:05:49.389689"
-    },
-    "42366948": {
-      "title": "Colonization with multidrug-resistant organisms (MDROs) including <i>Candidozyma auris</i> among residents in ventilator-designated versus non-ventilator-designated beds at skilled nursing facilities (SNFs).",
-      "reported_at": "2026-06-30T23:05:49.389689"
-    },
-    "42377693": {
-      "title": "Tetracycline for Helicobacter pylori eradication: a narrative review from quadruple to dual therapy.",
-      "reported_at": "2026-06-30T23:05:49.389689"
-    },
-    "42378733": {
-      "title": "Impact of Xpert® MRSA/SA blood culture PCR test on antimicrobial utilization at a large teaching hospital.",
-      "reported_at": "2026-06-30T23:05:49.389689"
-    },
     "41903297": {
       "title": "Should we screen for occult bacterial infection before kidney transplant? Balancing stewardship and patient safety.",
       "reported_at": "2026-07-01T23:08:05.457525"
@@ -3019,6 +2999,18 @@
     "43226771": {
       "title": "<i>In vitro</i> activity of SCY-247 against bloodstream and intra-abdominal <i>Candida</i> isolates using the EUCAST reference method: proposal of species-specific wild-type upper limits.",
       "reported_at": "2026-12-27T01:12:14.011340"
+    },
+    "42937526": {
+      "title": "Changing National and Regional Trends in Drug Use-Associated Infective Endocarditis From 2016 to 2022.",
+      "reported_at": "2026-12-28T01:56:10.795864"
+    },
+    "42873190": {
+      "title": "Outpatient Antibiotic Fills and 30-Day Readmission Following Patient-Directed Discharge in Drug Use-Associated Infective Endocarditis in a National Medicaid Cohort.",
+      "reported_at": "2026-12-28T01:56:10.795864"
+    },
+    "43224152": {
+      "title": "Unexpected discovery of new species in clinical microbiology through systematic genome sequencing of relevant isolates.",
+      "reported_at": "2026-12-28T01:56:10.795864"
     }
   }
 }
