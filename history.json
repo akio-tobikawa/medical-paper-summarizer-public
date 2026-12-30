@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42377463": {
-      "title": "Effects of a clinical metagenomics intervention on clinical outcomes, healthcare costs, and health-related quality of life in patients with sepsis or septic shock: results of the randomized-controlled DigiSep trial.",
-      "reported_at": "2026-07-02T22:59:28.249960"
-    },
-    "41644094": {
-      "title": "Genomic determinants of Bacillus cereus and outcomes of infection in preterm neonates: a multicentre retrospective study.",
-      "reported_at": "2026-07-02T22:59:28.249960"
-    },
-    "42365340": {
-      "title": "Multidisciplinary telemedicine intervention for ICU recovery: the TelePORT feasibility randomized trial.",
-      "reported_at": "2026-07-02T22:59:28.249960"
-    },
-    "42387347": {
-      "title": "Cytokine-based strategies to improve prognostic enrichment of pediatric ARDS.",
-      "reported_at": "2026-07-02T22:59:28.249960"
-    },
-    "42387129": {
-      "title": "A review of bloodstream infections-pathogens, pathogenesis, diagnostic strategies, treatment methods-challenges and future aspects.",
-      "reported_at": "2026-07-02T22:59:28.249960"
-    },
     "42386092": {
       "title": "Enterprise Risk Management-Based Framework for Surgical Site Infection Prevention in Gynecologic Surgery: A Multidisciplinary Implementation Study.",
       "reported_at": "2026-07-03T22:57:00.000783"
@@ -3011,6 +2991,22 @@
     "43230976": {
       "title": "Tetrabromobisphenol A (TBBPA) acts as a membrane-active antibacterial agent.",
       "reported_at": "2026-12-29T04:09:42.709342"
+    },
+    "43250992": {
+      "title": "Early antibiotic therapy targeting the colonizing organism in carbapenem-resistant Enterobacterales rectal carriers with infection: a target trial emulation.",
+      "reported_at": "2026-12-30T02:25:07.000575"
+    },
+    "43243822": {
+      "title": "Gonorrhoea vaccines: from cross-protection to targeted vaccine design.",
+      "reported_at": "2026-12-30T02:25:07.000575"
+    },
+    "43241724": {
+      "title": "Convergence of carbapenem resistance and non-classical hypermucoviscosity in urinary Klebsiella pneumoniae: emergence of a predominant genetic cluster (C11).",
+      "reported_at": "2026-12-30T02:25:07.000575"
+    },
+    "43235027": {
+      "title": "Group B Streptococcus screening in pregnant women: a Belgian multicentre study evaluating the predictive value of antenatal screening with real-time PCR.",
+      "reported_at": "2026-12-30T02:25:07.000575"
     }
   }
 }
