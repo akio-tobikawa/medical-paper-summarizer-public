@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42386092": {
-      "title": "Enterprise Risk Management-Based Framework for Surgical Site Infection Prevention in Gynecologic Surgery: A Multidisciplinary Implementation Study.",
-      "reported_at": "2026-07-03T22:57:00.000783"
-    },
-    "41865593": {
-      "title": "Healthcare associated infections (HAI): Insights into epidemiology, microbiology, and diagnostics.",
-      "reported_at": "2026-07-03T22:57:00.000783"
-    },
     "42398785": {
       "title": "Vancomycin Penetration into Intra-abdominal Compartments: Site Concentration Disparities and Implications for Dose Optimization in Gram-Positive Infections.",
       "reported_at": "2026-07-04T22:52:44.630729"
@@ -3007,6 +2999,14 @@
     "43235027": {
       "title": "Group B Streptococcus screening in pregnant women: a Belgian multicentre study evaluating the predictive value of antenatal screening with real-time PCR.",
       "reported_at": "2026-12-30T02:25:07.000575"
+    },
+    "43250764": {
+      "title": "U- AND J-SHAPED RELATIONSHIPS IN CRITICAL ILLNESS: IMPLICATIONS FOR PHYSIOLOGICAL TARGETS AND PATIENT OUTCOMES.",
+      "reported_at": "2026-12-31T02:07:11.762512"
+    },
+    "43240825": {
+      "title": "Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study.",
+      "reported_at": "2026-12-31T02:07:11.762512"
     }
   }
 }
