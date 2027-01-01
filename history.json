@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42398785": {
-      "title": "Vancomycin Penetration into Intra-abdominal Compartments: Site Concentration Disparities and Implications for Dose Optimization in Gram-Positive Infections.",
-      "reported_at": "2026-07-04T22:52:44.630729"
-    },
-    "42002115": {
-      "title": "Aggressive joint pharmacokinetic/pharmacodynamic target attainment of TDM-guided continuous infusion meropenem-vaborbactam monotherapy: A valuable strategy for maximizing the microbiological outcome of documented KPC-producing Enterobacterales infections?",
-      "reported_at": "2026-07-04T22:52:44.630729"
-    },
-    "42396859": {
-      "title": "Favipiravir tissue distribution and inhibitory quotients in preclinical models: towards a pipeline for evidence-based antiviral repurposing.",
-      "reported_at": "2026-07-04T22:52:44.630729"
-    },
-    "42391123": {
-      "title": "Incidence and factors associated with subtherapeutic cefazolin levels among patients with severe infections.",
-      "reported_at": "2026-07-04T22:52:44.630729"
-    },
-    "41997431": {
-      "title": "Model-informed cefepime dosing in paediatric patients receiving continuous renal replacement therapy.",
-      "reported_at": "2026-07-04T22:52:44.630729"
-    },
     "41720147": {
       "title": "Development and validation of the AURIS score for predicting candidaemia in Candidozyma auris-colonised patients in the intensive care unit: a bicentric retrospective cohort study.",
       "reported_at": "2026-07-05T22:57:17.660967"
@@ -3007,6 +2987,14 @@
     "43240825": {
       "title": "Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study.",
       "reported_at": "2026-12-31T02:07:11.762512"
+    },
+    "43245671": {
+      "title": "Incidence and Modifiable Etiological Factors of Surgical-Site Infection: A European Prospective Multicenter Cohort Study.",
+      "reported_at": "2027-01-01T02:23:00.188410"
+    },
+    "42957133": {
+      "title": "Nasal photodisinfection and surgical site infection following coronary bypass surgery: an interrupted time series analysis.",
+      "reported_at": "2027-01-01T02:23:00.188410"
     }
   }
 }
